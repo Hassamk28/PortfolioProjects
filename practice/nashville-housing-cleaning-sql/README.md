@@ -1,7 +1,7 @@
 # Nashville Housing Data Cleaning (SQL)
 
-**Script:** [nashville_housing_cleaning.sql](nashville_housing_cleaning.sql)
-**Tools:** Microsoft SQL Server (T-SQL)
+**Script:** [nashville_housing_cleaning.sql](nashville_housing_cleaning.sql)  
+**Tools:** Microsoft SQL Server (T-SQL)  
 
 ## The goal
 Turn a raw Nashville real-estate sales dataset into a clean table that is ready

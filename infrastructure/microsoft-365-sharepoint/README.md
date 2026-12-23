@@ -1,7 +1,7 @@
 # Microsoft 365 and SharePoint Restructuring
 
-**Role:** Planned and carried out the restructure as the sole administrator
-**Tools:** SharePoint Online, Microsoft 365 groups, Entra ID, PnP PowerShell
+**Role:** Planned and carried out the restructure as the sole administrator  
+**Tools:** SharePoint Online, Microsoft 365 groups, Entra ID, PnP PowerShell  
 
 > Case study for a nonprofit. Site names, URLs and tenant details are left out. The script in this folder is a sanitized example, not the production version.
 

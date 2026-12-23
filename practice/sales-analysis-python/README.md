@@ -1,7 +1,7 @@
 # Sales Data Analysis (Python)
 
-**Notebook:** [sales_analysis.ipynb](sales_analysis.ipynb)
-**Tools:** pandas, matplotlib, itertools, collections
+**Notebook:** [sales_analysis.ipynb](sales_analysis.ipynb)  
+**Tools:** pandas, matplotlib, itertools, collections  
 
 ## The goal
 Act like an analyst handed a folder of raw sales files and a list of stakeholder

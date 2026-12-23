@@ -1,7 +1,7 @@
 # Automatic File Sorter
 
-**Notebook:** [automatic_file_sorter.ipynb](automatic_file_sorter.ipynb)
-**Tools:** Python (`os`, `shutil`)
+**Notebook:** [automatic_file_sorter.ipynb](automatic_file_sorter.ipynb)  
+**Tools:** Python (`os`, `shutil`)  
 
 ## The goal
 Clean up a cluttered Downloads folder automatically.

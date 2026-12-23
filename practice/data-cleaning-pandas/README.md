@@ -1,7 +1,7 @@
 # Data Cleaning in pandas
 
-**Notebook:** [data_cleaning_pandas.ipynb](data_cleaning_pandas.ipynb)
-**Tools:** pandas
+**Notebook:** [data_cleaning_pandas.ipynb](data_cleaning_pandas.ipynb)  
+**Tools:** pandas  
 
 ## The goal
 Take a messy customer call list and turn it into a clean list a call team
