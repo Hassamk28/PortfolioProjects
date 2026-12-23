@@ -1,8 +1,8 @@
 # Case Study: Volunteer Check-In System for Meals on Wheels Collin County
 
-**Role:** Designed, built, deployed, and documented the system
-**Stack:** Node.js, Express, SQLite, HTML/CSS/JavaScript, Server-Sent Events, Excel (exceljs)
-**Status:** In production, used on every delivery day
+**Role:** Designed, built, deployed, and documented the system  
+**Stack:** Node.js, Express, SQLite, HTML/CSS/JavaScript, Server-Sent Events, Excel (exceljs)  
+**Status:** In production, used on every delivery day  
 
 > This is a case study only. The source code and all operational data belong to
 > Meals on Wheels Collin County and are not published. Screenshots use

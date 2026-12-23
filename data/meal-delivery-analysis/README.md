@@ -1,8 +1,8 @@
 # 2025 Meal Delivery Analysis
 
-**Role:** Did the analysis
-**Tools:** Python, pandas
-**Period:** Calendar year 2025 (January to December, not the fiscal year)
+**Role:** Did the analysis  
+**Tools:** Python, pandas  
+**Period:** Calendar year 2025 (January to December, not the fiscal year)  
 
 > Case study for Meals on Wheels Collin County. No client records or real exports are included. The script in this folder is a sanitized example that makes up its own data.
 

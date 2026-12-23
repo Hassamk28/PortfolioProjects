@@ -1,7 +1,7 @@
 # Personal Homelab
 
-**Status:** In progress
-**Tools:** Proxmox VE, Debian, Docker, Home Assistant, Immich, AdGuard Home, Tailscale
+**Status:** In progress  
+**Tools:** Proxmox VE, Debian, Docker, Home Assistant, Immich, AdGuard Home, Tailscale  
 
 I'm building this at home to learn virtualization and networking by running real services. The first goal is to replace cloud photo storage with a photo server I control.
 

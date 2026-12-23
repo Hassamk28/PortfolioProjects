@@ -1,7 +1,7 @@
 # Device Management
 
-**Role:** Set up and manage the organization's laptops and iPads
-**Tools:** Microsoft Intune, Windows Autopilot, compliance policies
+**Role:** Set up and manage the organization's laptops and iPads  
+**Tools:** Microsoft Intune, Windows Autopilot, compliance policies  
 
 > Case study for a nonprofit. Policy settings, device counts and account details are left out.
 

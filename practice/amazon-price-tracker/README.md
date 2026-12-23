@@ -1,7 +1,7 @@
 # Amazon Price Tracker
 
-**Notebook:** [amazon_price_tracker.ipynb](amazon_price_tracker.ipynb)
-**Tools:** BeautifulSoup, requests, csv, pandas, datetime
+**Notebook:** [amazon_price_tracker.ipynb](amazon_price_tracker.ipynb)  
+**Tools:** BeautifulSoup, requests, csv, pandas, datetime  
 
 ## The goal
 Track a product's price over time automatically, without checking the page by

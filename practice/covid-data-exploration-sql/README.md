@@ -1,7 +1,7 @@
 # COVID-19 Data Exploration (SQL)
 
-**Script:** [covid_data_exploration.sql](covid_data_exploration.sql)
-**Tools:** Microsoft SQL Server (T-SQL)
+**Script:** [covid_data_exploration.sql](covid_data_exploration.sql)  
+**Tools:** Microsoft SQL Server (T-SQL)  
 
 ## The goal
 Explore global COVID-19 case, death, and vaccination data to answer questions

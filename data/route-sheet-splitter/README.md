@@ -1,7 +1,7 @@
 # Route Sheet Splitter
 
-**Role:** Wrote the script
-**Tools:** Python, pypdf
+**Role:** Wrote the script  
+**Tools:** Python, pypdf  
 
 > Case study for Meals on Wheels Collin County. Real route sheets contain private information, so none are shown here. The script in this folder is a sanitized example that makes its own fake PDF.
 

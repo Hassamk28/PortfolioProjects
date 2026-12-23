@@ -1,8 +1,8 @@
 # Office Network and Camera Modernization
 
-**Role:** Planned the project, chose the platform, and installed the core equipment
-**Status:** Live
-**Tools:** UniFi gateway, UniFi PoE switching, UniFi cameras, cellular internet failover
+**Role:** Planned the project, chose the platform, and installed the core equipment  
+**Status:** Live  
+**Tools:** UniFi gateway, UniFi PoE switching, UniFi cameras, cellular internet failover  
 
 > Case study for a nonprofit office. Models, counts, locations, addressing and security settings are left out on purpose.
 

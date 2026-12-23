@@ -1,8 +1,8 @@
 # Power Automate Workflows
 
-**Role:** Designed and built the workflows
-**Status:** Live
-**Tools:** Power Automate, Microsoft 365, SharePoint, Excel, Jotform
+**Role:** Designed and built the workflows  
+**Status:** Live  
+**Tools:** Power Automate, Microsoft 365, SharePoint, Excel, Jotform  
 
 > Case study for a nonprofit. No form fields, client data, staff data, URLs or flow exports are included.
 
